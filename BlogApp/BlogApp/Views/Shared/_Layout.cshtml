@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>@ViewData["Title"] - BlogApp</title>
+	
+	<!-- Google Fonts: Inter -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+	
+	<link rel="stylesheet" href="~/lib/bootstrap/css/bootstrap.min.css">
+	<link rel="stylesheet" href="~/lib/bootstrap-icons/font/bootstrap-icons.min.css">
+	<link rel="stylesheet" href="~/css/style.css">
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg bg-white shadow-sm">
+	<div class="container">
+		<a href="/" class="navbar-brand fw-bold">
+			<i class="bi bi-code-square text-primary"></i> BlogApp
+		</a>
+
+		<!-- Navbar Toggler Button -->
+		<button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+		        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+			<span class="navbar-toggler-icon"></span>
+		</button>
+
+		<!-- Collapsible Content -->
+		<div class="collapse navbar-collapse" id="navbarSupportedContent">
+			<ul class="navbar-nav me-auto">
+				<li class="nav-item">
+					<a href="/home/about" class="nav-link">Hakkımızda</a>
+				</li>
+				<li class="nav-item">
+					<a href="/home/contact" class="nav-link">İletişim</a>
+				</li>
+				<li class="nav-item">
+					<a href="/tags" class="nav-link">Etiketler</a>
+				</li>
+			</ul>
+			<ul class="navbar-nav ms-auto">
+				@if (User.Identity!.IsAuthenticated)
+				{
+					@if (User.IsInRole("admin"))
+					{
+						<li class="nav-item">
+							<a href="/Posts/List" class="nav-link text-danger fw-bold"><i class="bi bi-shield-check"></i> Admin Paneli</a>
+						</li>
+						<li class="nav-item">
+							<a href="/Home/Messages" class="nav-link"><i class="bi bi-envelope"></i> Mesajlar</a>
+						</li>
+					}
+					else
+					{
+						<li class="nav-item">
+							<a href="/Posts/List" class="nav-link">Yazılarım</a>
+						</li>
+					}
+					<li class="nav-item">
+						<a href="/Posts/Create" class="nav-link">Paylaş</a>
+					</li>
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+						   data-bs-toggle="dropdown" aria-expanded="false">
+							<i class="bi bi-person-circle"></i> @User.Identity.Name
+						</a>
+						<ul class="dropdown-menu dropdown-menu-end shadow border-0" aria-labelledby="navbarDropdown">
+							<li>
+								<a class="dropdown-item"
+								   href="/profile/@User.Identity.Name">Profil</a>
+							</li>
+							<li>
+								<a class="dropdown-item"
+								   href="/Users/ChangePassword">Şifreni Değiştir</a>
+							</li>
+							<li><hr class="dropdown-divider"></li>
+							<li>
+								<a href="/auth/logout" class="dropdown-item text-danger">Logout</a>
+							</li>
+						</ul>
+					</li>
+				}
+				else
+				{
+					<li class="nav-item">
+						<a href="/auth/login" class="nav-link">Giriş Yap</a>
+					</li>
+					<li class="nav-item">
+						<a href="/auth/register" class="nav-link btn btn-primary btn-sm text-white ms-lg-2 px-3 mt-1 mt-lg-0">Kayıt Ol</a>
+					</li>
+				}
+			</ul>
+		</div>
+	</div>
+</nav>
+
+<div class="container mt-3">
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show shadow-sm" role="alert">
+            <i class="bi bi-check-circle-fill me-2"></i> @TempData["SuccessMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+    @if (TempData["WelcomeMessage"] != null)
+    {
+        <div class="alert alert-primary alert-dismissible fade show shadow-sm" role="alert">
+            <i class="bi bi-hand-thumbs-up-fill me-2"></i> @TempData["WelcomeMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+	@RenderBody()
+</div>
+
+<script src="~/lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+@RenderSection("Scripts", required: false)
+</body>
+
+</html>

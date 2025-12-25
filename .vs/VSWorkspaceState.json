@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\BlogApp",
+    "\\BlogApp\\.idea",
+    "\\BlogApp\\BlogApp",
+    "\\BlogApp\\BlogApp\\Controllers",
+    "\\BlogApp\\BlogApp\\Data",
+    "\\BlogApp\\BlogApp\\Entity",
+    "\\BlogApp\\BlogApp\\Models"
+  ],
+  "SelectedNode": "\\BlogApp\\BlogApp\\Controllers\\PostsController.cs",
+  "PreviewInSolutionExplorer": false
+}

@@ -1,0 +1,66 @@
+@{
+    ViewData["Title"] = "Kayıt Ol";
+}
+@model RegisterViewModel
+
+<div class="auth-wrapper">
+    <div class="auth-card" style="max-width: 550px;">
+        <div class="auth-header">
+            <i class="bi bi-person-plus-fill"></i>
+            <h1>Kayıt Ol</h1>
+            <p class="text-muted">Yeni bir yolculuğa başlamak üzeresin.</p>
+        </div>
+
+        <form asp-action="Register" method="post">
+            <div asp-validation-summary="All" class="text-danger small mb-3"></div>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="input-group-modern">
+                        <i class="bi bi-at"></i>
+                        <input asp-for="UserName" class="form-control" placeholder="Kullanıcı Adı">
+                        <span asp-validation-for="UserName" class="text-danger small"></span>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="input-group-modern">
+                        <i class="bi bi-person-fill"></i>
+                        <input asp-for="Name" class="form-control" placeholder="Ad Soyad">
+                        <span asp-validation-for="Name" class="text-danger small"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-group-modern">
+                <i class="bi bi-envelope-fill"></i>
+                <input asp-for="Email" class="form-control" placeholder="E-posta Adresi">
+                <span asp-validation-for="Email" class="text-danger small"></span>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="input-group-modern">
+                        <i class="bi bi-key-fill"></i>
+                        <input asp-for="Password" type="password" class="form-control" placeholder="Parola">
+                        <span asp-validation-for="Password" class="text-danger small"></span>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="input-group-modern">
+                        <i class="bi bi-shield-lock"></i>
+                        <input asp-for="ConfirmPassword" type="password" class="form-control" placeholder="Tekrar">
+                        <span asp-validation-for="ConfirmPassword" class="text-danger small"></span>
+                    </div>
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary auth-btn">
+                <span>Kaydı Tamamla</span> <i class="bi bi-check2-all"></i>
+            </button>
+        </form>
+
+        <div class="auth-footer">
+            Hesabın var mı? <a href="/auth/login">Giriş Yap</a>
+        </div>
+    </div>
+</div>

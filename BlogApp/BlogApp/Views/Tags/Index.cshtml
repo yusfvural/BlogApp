@@ -1,0 +1,17 @@
+@model List<BlogApp.Entity.Tag>
+
+@{
+    ViewData["Title"] = "Etiketler";
+}
+
+<div class="mt-4">
+    <h2 class="mb-4"><i class="bi bi-tags text-primary"></i> Popüler Etiketler</h2>
+    <div class="d-flex flex-wrap gap-3">
+        @foreach (var tag in Model)
+        {
+            <a href="/posts/tag/@tag.Url" class="btn btn-outline-primary rounded-pill px-4 py-2 shadow-sm">
+                #@tag.Text
+            </a>
+        }
+    </div>
+</div>

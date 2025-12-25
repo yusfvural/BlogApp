@@ -1,0 +1,58 @@
+@{
+    ViewData["Title"] = "Ana Sayfa";
+}
+
+<div class="container py-5">
+    <!-- Hero Section -->
+    <div class="row align-items-center min-vh-75 g-5 animate-fade-up">
+        <div class="col-lg-6">
+            <div class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill mb-3 fw-bold">
+                🚀 Geleceğin Blog Deneyimi
+            </div>
+            <h1 class="display-3 fw-bold text-dark mb-4" style="letter-spacing: -2px; line-height: 1.1;">
+                Fikirlerini Dünyayla <span class="text-primary">Paylaş.</span>
+            </h1>
+            <p class="lead text-muted mb-5 fs-5">
+                Modern mimari, yüksek performans ve şık tasarımın buluştuğu BlogApp ile içerik üretmek hiç bu kadar keyifli olmamıştı.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+                <a href="/posts" class="btn btn-primary btn-lg px-5 shadow-lg">
+                    Keşfetmeye Başla <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+                <a href="/auth/register" class="btn btn-outline-dark btn-lg px-5 border-2">
+                    Yazar Ol
+                </a>
+            </div>
+            
+            <div class="mt-5 d-flex align-items-center gap-4 border-top pt-5">
+                <div>
+                    <h4 class="fw-bold mb-0">100+</h4>
+                    <small class="text-muted">Kullanıcı</small>
+                </div>
+                <div class="vr opacity-10"></div>
+                <div>
+                    <h4 class="fw-bold mb-0">500+</h4>
+                    <small class="text-muted">İçerik</small>
+                </div>
+                <div class="vr opacity-10"></div>
+                <div>
+                    <h4 class="fw-bold mb-0">1M+</h4>
+                    <small class="text-muted">Okunma</small>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="position-relative">
+                <div class="bg-primary position-absolute w-100 h-100 rounded-5 opacity-10 rotate-3" style="z-index: -1;"></div>
+                <img src="/img/1.jpg" class="img-fluid rounded-5 shadow-2xl transform-hover" alt="Hero Image">
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .min-vh-75 { min-height: 75vh; }
+    .rotate-3 { transform: rotate(3deg); }
+    .transform-hover { transition: transform 0.5s ease; }
+    .transform-hover:hover { transform: scale(1.02) rotate(-1deg); }
+</style>

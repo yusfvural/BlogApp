@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yusfv\\Downloads\\BlogApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yusfv\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Controllers\\PostsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BlogApp\\BlogApp\\Controllers\\PostsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yusfv\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Models\\ContactViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BlogApp\\BlogApp\\Models\\ContactViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yusfv\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Models\\PostsViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BlogApp\\BlogApp\\Models\\PostsViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yusfv\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Models\\PostCreateViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BlogApp\\BlogApp\\Models\\PostCreateViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yusfv\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Models\\RegisterViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BlogApp\\BlogApp\\Models\\RegisterViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yusfv\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Models\\ChangePasswordViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BlogApp\\BlogApp\\Models\\ChangePasswordViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yusfv\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Entity\\Comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BlogApp\\BlogApp\\Entity\\Comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PostsController.cs",
+              "DocumentMoniker": "C:\\Users\\yusfv\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Controllers\\PostsController.cs",
+              "RelativeDocumentMoniker": "BlogApp\\BlogApp\\Controllers\\PostsController.cs",
+              "ToolTip": "C:\\Users\\yusfv\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Controllers\\PostsController.cs",
+              "RelativeToolTip": "BlogApp\\BlogApp\\Controllers\\PostsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T11:26:40.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ContactViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\yusfv\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Models\\ContactViewModel.cs",
+              "RelativeDocumentMoniker": "BlogApp\\BlogApp\\Models\\ContactViewModel.cs",
+              "ToolTip": "C:\\Users\\yusfv\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Models\\ContactViewModel.cs",
+              "RelativeToolTip": "BlogApp\\BlogApp\\Models\\ContactViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T10:58:31.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PostsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\yusfv\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Models\\PostsViewModel.cs",
+              "RelativeDocumentMoniker": "BlogApp\\BlogApp\\Models\\PostsViewModel.cs",
+              "ToolTip": "C:\\Users\\yusfv\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Models\\PostsViewModel.cs",
+              "RelativeToolTip": "BlogApp\\BlogApp\\Models\\PostsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T10:58:30.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PostCreateViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\yusfv\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Models\\PostCreateViewModel.cs",
+              "RelativeDocumentMoniker": "BlogApp\\BlogApp\\Models\\PostCreateViewModel.cs",
+              "ToolTip": "C:\\Users\\yusfv\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Models\\PostCreateViewModel.cs",
+              "RelativeToolTip": "BlogApp\\BlogApp\\Models\\PostCreateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T10:58:29.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\yusfv\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Models\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "BlogApp\\BlogApp\\Models\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\yusfv\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Models\\RegisterViewModel.cs",
+              "RelativeToolTip": "BlogApp\\BlogApp\\Models\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T10:58:28.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChangePasswordViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\yusfv\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Models\\ChangePasswordViewModel.cs",
+              "RelativeDocumentMoniker": "BlogApp\\BlogApp\\Models\\ChangePasswordViewModel.cs",
+              "ToolTip": "C:\\Users\\yusfv\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Models\\ChangePasswordViewModel.cs",
+              "RelativeToolTip": "BlogApp\\BlogApp\\Models\\ChangePasswordViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T11:28:31.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "C:\\Users\\yusfv\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Entity\\Comment.cs",
+              "RelativeDocumentMoniker": "BlogApp\\BlogApp\\Entity\\Comment.cs",
+              "ToolTip": "C:\\Users\\yusfv\\Downloads\\BlogApp\\BlogApp\\BlogApp\\Entity\\Comment.cs",
+              "RelativeToolTip": "BlogApp\\BlogApp\\Entity\\Comment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T11:28:23.201Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

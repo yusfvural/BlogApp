@@ -1,0 +1,77 @@
+@{
+    ViewData["Title"] = "Hakkımızda";
+}
+
+<div class="container mt-5">
+    <div class="row align-items-center mb-5">
+        <div class="col-lg-6">
+            <h6 class="text-primary fw-bold text-uppercase mb-2">BİZ KİMİZ?</h6>
+            <h1 class="display-5 fw-bold mb-4">@ViewBag.Message</h1>
+            <p class="lead text-muted mb-4">
+                BlogApp, fikirlerin özgürce paylaşıldığı, bilginin bir tıkla milyonlara ulaştığı modern bir dijital platform oluşturma vizyonuyla doğdu.
+            </p>
+            <p class="mb-4">
+                2025 yılında temelleri atılan platformumuz, yazarların ve okurların en doğal haliyle buluştuğu, 
+                teknolojinin sanatsal bir içerikle harmanlandığı bir topluluk olmayı hedeflemektedir. 
+                Sadece bir blog değil, aynı zamanda bir bilgi kütüphanesi olma yolunda ilerliyoruz.
+            </p>
+            <div class="row g-4 mb-4">
+                <div class="col-6">
+                    <div class="d-flex align-items-center">
+                        <div class="bg-primary bg-opacity-10 p-2 rounded-3 me-3">
+                            <i class="bi bi-people text-primary fs-4"></i>
+                        </div>
+                        <div>
+                            <h5 class="mb-0 fw-bold">10K+</h5>
+                            <small class="text-muted">Aktif Yazar</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="d-flex align-items-center">
+                        <div class="bg-success bg-opacity-10 p-2 rounded-3 me-3">
+                            <i class="bi bi-journal-text text-success fs-4"></i>
+                        </div>
+                        <div>
+                            <h5 class="mb-0 fw-bold">50K+</h5>
+                            <small class="text-muted">Günlük Okuma</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="position-relative">
+                <img src="/img/1.jpg" class="img-fluid rounded-4 shadow-lg" alt="About Us">
+                <div class="position-absolute bottom-0 start-0 bg-white p-4 m-4 rounded-4 shadow-sm d-none d-md-block" style="max-width: 250px;">
+                    <i class="bi bi-quote fs-1 text-primary opacity-25"></i>
+                    <p class="mb-0 italic small">"Bilgi paylaştıkça çoğalır. BlogApp ile bu süreci daha keyifli hale getiriyoruz."</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row text-center g-4 py-5 border-top">
+        <div class="col-md-4">
+            <div class="p-4">
+                <i class="bi bi-shield-check text-primary display-5 mb-3"></i>
+                <h4 class="fw-bold">Güvenilir İçerik</h4>
+                <p class="text-muted small">Tüm yazılarımız topluluk standartlarımıza uygunluk açısından sürekli denetlenir.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="p-4">
+                <i class="bi bi-lightning-charge text-primary display-5 mb-3"></i>
+                <h4 class="fw-bold">Yüksek Performans</h4>
+                <p class="text-muted small">Modern altyapımız sayesinde içeriklerinize saniyeler içinde erişebilirsiniz.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="p-4">
+                <i class="bi bi-heart text-primary display-5 mb-3"></i>
+                <h4 class="fw-bold">Topluluk Odaklı</h4>
+                <p class="text-muted small">Kullanıcı deneyimini her zaman en ön planda tutan bir yaklaşıma sahibiz.</p>
+            </div>
+        </div>
+    </div>
+</div>
